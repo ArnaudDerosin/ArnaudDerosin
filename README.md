@@ -11,7 +11,12 @@
 
 ---
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArnaudDerosin/readme/master/assets/intro-title-dark-v5.svg?v=20261007a"><img src="https://raw.githubusercontent.com/ArnaudDerosin/readme/master/assets/intro-title-light-v5.svg?v=20261007a" alt="Engineering software, leveraging AI, crafting meaningful experiences - mobile-first engineer working with React Native, Swift, Kotlin, TypeScript and AI tooling" width="490"></picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 520px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 900px)" srcset="assets/ascii-film-mobile-poster.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ascii-film-desktop-poster.png">
+  <source media="(max-width: 520px), (min-width: 768px) and (max-width: 900px)" srcset="assets/ascii-film-mobile.webp">
+  <img src="assets/ascii-film-desktop.webp" alt="Arnaud Derosin - a short film in 3D ASCII: his name sets behind Mount Fuji, an eagle crosses the sky above a lioness resting under a cherry tree, the camera swings over a forested mountain to an empty beach at sunset and dives among the summer fish of west Izu, a giant sword cuts the scene open onto Arnaud's eye, and the camera circles his face, past the words explore, learn, create, to the phone in his hand, where his name rises on a black screen and draws the same world up behind it" width="490">
+</picture>
 
 ---
 
