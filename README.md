@@ -8,6 +8,7 @@
 </p>
 
 <div>Software Engineer at <a href="https://nature.global/">Nature Inc</a>.</div>
+<div>Building <a href="https://causal-core.github.io/">CausalCore</a>, an indie game studio where every touch sparks a little wonder.</div>
 
 ---
 
