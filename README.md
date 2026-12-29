@@ -27,7 +27,7 @@ AI is part of my daily workflow. It handles the repetitive work and helps me shi
 
 I care about the parts that often get skipped: symmetry, spacing, loading states, and every edge case beyond the happy path. That's usually the difference between an app people try and an app people keep.
 
-Outside of work, I find inspiration in design, from homes and architecture to art and calligraphy. I love nature and animals, and I always want to know how things are built.
+Outside of work, I find inspiration in design, from homes and architecture to art and calligraphy. I love nature and animals, and I'm endlessly curious about how things are made.
 
 ---
 
