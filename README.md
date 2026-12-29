@@ -8,7 +8,7 @@
 </p>
 
 <div>Software Engineer at <a href="https://nature.global/">Nature Inc</a>.</div>
-<div>Building <a href="https://causal-core.github.io/">CausalCore</a>, an indie game studio where every touch sparks a little wonder.</div>
+<div>Building <a href="https://causal-core.github.io/">CausalCore</a>, an indie game studio.</div>
 
 ---
 
@@ -21,13 +21,13 @@
 
 ---
 
-With a full-stack foundation, I specialize in building high-quality mobile applications from concept to production. I enjoy working across the entire stack, from backend architecture and APIs to pixel-perfect UI and intuitive UX, transforming ideas into products that solve real problems and make a positive impact on people's everyday lives.
+I'm a software engineer specialized in mobile. I build apps end to end, from first idea to production, with React Native, Swift and Kotlin, plus the backend and APIs behind them.
 
-I use AI to automate repetitive work, accelerate development and streamline workflows, allowing me to focus on architecture, creativity and crafting intuitive experiences.
+AI is part of my daily workflow. It handles the repetitive work and helps me ship faster, which leaves more time for architecture, product decisions and craft.
 
-I believe great software lives in the details. Every interaction, animation and pixel has a purpose, and I enjoy refining products until they feel seamless, elegant and effortless.
+I care about the parts that often get skipped: symmetry, spacing, loading states, and every edge case beyond the happy path. That's usually the difference between an app people try and an app people keep.
 
-Outside of coding, I find inspiration in nature, calligraphy and architecture. I'm equally fascinated by everyday life and human behavior, drawing from the world around me to create products that feel natural, intuitive and genuinely enjoyable to use.
+Outside of work, I find inspiration in design, from homes and architecture to art and calligraphy. I love nature and animals, and I always want to know how things are built.
 
 ---
 
