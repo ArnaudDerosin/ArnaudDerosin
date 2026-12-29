@@ -31,14 +31,16 @@ Outside of coding, I find inspiration in nature, calligraphy and architecture. I
 
 ---
 
-<details>
-<summary>📝 Articles</summary>
+**Latest article** · <a href="https://medium.com/@arnaud.derosin/c-c-how-i-turned-my-claude-plan-into-the-perfect-mac-translator-142737b376d2">⌘C C: How I Turned My Claude Plan into the Perfect Mac Translator</a>
 
-- 📱 <a href="https://engineering.nature.global/entry/nature-remo-dark-mode">Implement Dark mode for an app developped with React Native</a>
-- 📱 <a href="https://medium.com/@arnaud.derosin/extend-the-reach-of-your-app-developing-lock-screen-widgets-ios16-e5d714b18815">Extend the reach of your app developing Lock Screen Widgets</a>
-- 📱 <a href="https://engineering.nature.global/entry/extend-reach-app-ios-live-activities">Extend the reach of your iOS application with Live Activities</a>
-- ⌚️ <a href="https://engineering.nature.global/entry/blog-fes-2022-apple-watch-screen-sizes">Apple Watch screen sizes guide</a>
-- 📱⌚️ <a href="https://medium.com/@arnaud.derosin/communicate-between-your-watchos-app-and-your-ios-app-developed-with-react-native-b86ebe153d34">Communicate between your watchOS app and your iOS app developed with React Native</a>
+<details>
+<summary>5 more articles</summary>
+
+- `iOS` <a href="https://engineering.nature.global/entry/extend-reach-app-ios-live-activities">Extend the reach of your iOS application with Live Activities</a>
+- `iOS` <a href="https://medium.com/@arnaud.derosin/extend-the-reach-of-your-app-developing-lock-screen-widgets-ios16-e5d714b18815">Extend the reach of your app developing Lock Screen Widgets</a>
+- `watchOS` <a href="https://engineering.nature.global/entry/blog-fes-2022-apple-watch-screen-sizes">Apple Watch screen sizes guide</a>
+- `watchOS` `React Native` <a href="https://medium.com/@arnaud.derosin/communicate-between-your-watchos-app-and-your-ios-app-developed-with-react-native-b86ebe153d34">Communicate between your watchOS app and your iOS app developed with React Native</a>
+- `React Native` <a href="https://engineering.nature.global/entry/nature-remo-dark-mode">Implement Dark mode for an app developed with React Native</a>
 
 </details>
 
